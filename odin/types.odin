@@ -1,6 +1,6 @@
 package sbos
 
-// Mirrors the C++ enums. Order matches src/*type.h (palette order matters for Color).
+// Mirrors the C++ enums. Order matches src/*type.h (the C++ original, in git history at 4e57c44) (palette order matters for Color).
 
 Color :: enum u8 {
 	Black, Blue, Green, Cyan, Red, Magenta, Brown, Light_Gray,

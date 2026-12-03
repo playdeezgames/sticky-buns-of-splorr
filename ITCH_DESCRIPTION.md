@@ -1,7 +1,7 @@
 # Itch.io page text
 
 Page: https://thegrumpygamedev.itch.io/sticky-buns-of-splorr
-Pasted in by hand; nothing here is published by the repo.
+Draft for the December 9, 2026 ship, not yet approved by the user. Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
 
 ## Short description
 
@@ -39,11 +39,14 @@ Game and code by TheGrumpyGameDev. The original was written in C++ earlier this 
 
 Text drawn with the DINOBYTE bitmap font by mby, https://mby.itch.io/dinobyte, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The font is used unmodified. Runs on the Odin runtime. Full notices are in NOTICES.txt inside the game files.
 
+*This page was updated by Claude, an AI agent (Claude Code), on behalf of The Grumpy GameDev.*
+
 ## Notes (not for the page)
 
-- Page slug is `sticky-buns-of-splorr`; `tools/ship.sh --push` sends `dist/web` to `thegrumpygamedev/sticky-buns-of-splorr:html`, the same channel the old Emscripten build used, so it replaces that build. The channel needs "This file will be played in the browser" ticked and "Kind of project" set to HTML; check that no old native upload is left on the page.
-- Embed: the canvas is 240 by 200 (6:5). 480 by 400 or any larger 6:5 size scales cleanly (the page letterboxes anything else).
+- Page slug is `sticky-buns-of-splorr`; `tools/ship.sh --push` sends `dist/web` to `thegrumpygamedev/sticky-buns-of-splorr:html`, the channel that already carries the Odin build (version 7, build 2137693, October 2026; read December 3, 2026). The page is already HTML, played in the browser, embed maximized, no native uploads. On ship day the description needs the Latest version line and the AI-agent line, and the page the Pages external link.
+- Embed: "Click to launch in fullscreen" (`embed[embed_type]` = `maximized`), the standing rule; the page letterboxes the 240 by 200 canvas. Not mobile friendly (keyboard only).
 - Cover: `assets/cover.png` (630 by 500). Screenshots, in page order: `assets/screenshots/01-play.png`, `02-menu.png`, `03-shoppe.png` (960 by 800 each). All are generated from the game's own renderer by `tools/make_cover.py`.
-- If the edit screen has a generative-AI disclosure field, fill it in to match the Credits paragraph.
-- Provenance of every shipped asset: `PROVENANCE.md`. The old cover (`ss/cover.png`) was drawn with the C++ build's font, whose provenance is unresolved; do not upload it.
+- AI disclosure: Yes, Code (the Odin port), with a statement matching the Credits paragraph.
+- External link "Latest version (GitHub Pages)", type Other: https://playdeezgames.github.io/sticky-buns-of-splorr/
+- Provenance of every shipped asset: `PROVENANCE.md`.
 - Ship order: commit, `bash tools/ship.sh` (builds and zips, does not push), look at `build/sticky-buns-html5.zip`, then `bash tools/ship.sh --push` only when you say so.
