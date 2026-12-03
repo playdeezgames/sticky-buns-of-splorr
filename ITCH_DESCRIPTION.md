@@ -1,7 +1,7 @@
 # Itch.io page text
 
 Page: https://thegrumpygamedev.itch.io/sticky-buns-of-splorr
-Draft for the December 9, 2026 ship, not yet approved by the user. Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
+Approved by the user December 3, 2026 ("Approve both drafts") for the December 9, 2026 ship. Pasted into the dashboard by an AI agent (Claude Code) through the user's Chrome; nothing here is published by the repo.
 
 ## Short description
 

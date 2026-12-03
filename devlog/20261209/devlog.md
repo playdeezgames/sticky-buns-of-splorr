@@ -1,6 +1,6 @@
 # Sticky Buns of SPLORR!!: a tidier build
 
-*Draft for December 9, 2026 (not for the post: this line). Post type: General update. Not yet approved by the user.*
+*Draft for December 9, 2026 (not for the post: this line). Post type: General update. Approved by the user December 3, 2026 ("Approve both drafts").*
 
 The knight is still hungry. This update changes nothing about the game itself:
 
